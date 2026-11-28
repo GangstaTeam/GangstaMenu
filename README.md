@@ -2,8 +2,7 @@
 [![Downloads](https://img.shields.io/github/downloads/GangstaTeam/GangstaMenu/total?label=Total%20Downloads&color=ED1459)](#)
 [![Latest Downloads](https://img.shields.io/github/downloads/GangstaTeam/GangstaMenu/latest/total?color=ED1459&label=Latest%20Downloads)](#)
 
-[![LOGO](https://github.com/user-attachments/assets/fd2da301-0374-4207-9134-541019b74ee4)](#)
-
+[![LOGO](https://github.com/user-attachments/assets/abccbdbe-8fc3-46e5-a1b9-983c56924a72)](#)
 
 ## Installation
 1. Download release build of [Gangsta Menu](https://github.com/GangstaTeam/GangstaMenu/releases/latest/download/GangstaMenu.zip).
